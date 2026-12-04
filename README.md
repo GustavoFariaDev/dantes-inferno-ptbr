@@ -74,6 +74,12 @@ O arquivo `patch/config_BLUS30405.yml` traz uma configuração só para este jog
 | VSync | Ligado | Sem imagem "rasgando" |
 | Tela cheia | Ligada | Alt+Enter alterna |
 
+
+### 60 FPS (opcional, recomendado)
+O jogo original roda a 30 FPS. O RPCS3 tem o patch oficial **"Unlock FPS"** (autor: franks), que libera **60 FPS** com a velocidade do jogo correta. Ele exige a **atualização 1.04** do jogo instalada no RPCS3.
+- **Pelo RPCS3:** menu **Gerenciar → Patches de jogo → Baixar patches mais recentes**. Depois procure *Dante's Inferno → Unlock FPS* e marque.
+- **Ou copie** `patch/patch_config.yml` para a pasta `config\` do RPCS3. O `config_BLUS30405.yml` já vem com limite de 60 FPS.
+
 **Para usar:** copie `config_BLUS30405.yml` para a pasta `config\custom_configs\` do RPCS3. Crie a pasta se ela não existir.
 
 - O jogo não oferece a opção 1080p porque o original é 720p. A escala de resolução já resolve isso, com qualidade melhor.

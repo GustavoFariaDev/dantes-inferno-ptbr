@@ -2,7 +2,7 @@ Video:
   Renderer: Vulkan
   Resolution: 1280x720
   Aspect ratio: 16:9
-  Frame limit: Auto
+  Frame limit: 60
   Shader Mode: Async Shader Recompiler
   Shader Precision: High
   VSync: true
