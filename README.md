@@ -1,5 +1,7 @@
 # Dante's Inferno (PS3) — Tradução PT-BR
 
+**Feita por Gustavo Silva Faria** — [github.com/GustavoFariaDev](https://github.com/GustavoFariaDev)
+
 Tradução **completa** de Dante's Inferno (PlayStation 3, versão americana **BLUS30405**) para o português do Brasil. Testada no emulador RPCS3.
 
 **O que está traduzido:**
@@ -102,7 +104,7 @@ O arquivo `patch/config_BLUS30405.yml` traz uma configuração só para este jog
 - `patch/traducao_ptbr.json` guarda só o texto em português, por tabela e posição.
 
 ### Créditos
-- Tradução, engenharia reversa e ferramentas: **GustavoFariaDev**, com auxílio de IA (Claude e Codex), revisada e testada no jogo.
+- Tradução, engenharia reversa e ferramentas: **Gustavo Silva Faria** ([GustavoFariaDev](https://github.com/GustavoFariaDev)). O crédito também aparece dentro do jogo, na tela de abertura, junto do aviso de copyright, com auxílio de IA (Claude e Codex), revisada e testada no jogo.
 - A tradução das DLCs (Dark Forest e outras) é um trabalho separado, do grupo **Brazilian Warriors**, e não faz parte deste repositório.
 - Dante's Inferno © Electronic Arts / Visceral Games. Projeto de fã, sem fins lucrativos e sem afiliação com a EA.
 
