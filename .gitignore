@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.VIV
+*.viv
+backup_original_ptbr/

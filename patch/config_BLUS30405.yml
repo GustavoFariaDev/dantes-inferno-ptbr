@@ -1,0 +1,13 @@
+Video:
+  Renderer: Vulkan
+  Resolution: 1280x720
+  Aspect ratio: 16:9
+  Frame limit: Auto
+  Shader Mode: Async Shader Recompiler
+  Shader Precision: High
+  VSync: true
+  Resolution Scale: 300
+  Anisotropic Filter Override: 16
+  Output Scaling Mode: Bilinear
+Miscellaneous:
+  Start games in fullscreen mode: true
