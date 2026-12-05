@@ -2,7 +2,7 @@
 
 **Feita por Gustavo Silva Faria** — [github.com/GustavoFariaDev](https://github.com/GustavoFariaDev)
 
-Tradução **completa** de Dante's Inferno (PlayStation 3, versão americana **BLUS30405**) para o português do Brasil. Testada no emulador RPCS3.
+Tradução **completa** de Dante's Inferno (PlayStation 3, versão americana **BLUS30405**) para o português do Brasil. Testada no emulador RPCS3. **Versão atual: 1.1** (05/12/2026).
 
 **O que está traduzido:**
 - menus, opções, dicas de carregamento e tutoriais;
@@ -101,6 +101,21 @@ O jogo original roda a 30 FPS. O RPCS3 tem o patch oficial **"Unlock FPS"** (aut
 
 ---
 
+## Versões
+
+**1.1 — 05/12/2026: revisão integral**
+- As 13.524 frases foram relidas uma a uma, com o inglês ao lado: 94 correções.
+- Poema: versos com o sentido invertido corrigidos (ex.: "os pisanos não podem ver Lucca"), um verso que estava vazio, concordância e nomes (Capraia, Calcabrina).
+- Falas: expressões traduzidas ao pé da letra ("Vá embora com você!" → "Fora daqui!", "Vou alimentar você com os cachorros" → "Vou jogar você para os cachorros!").
+- Acentos: 6 frases que apareciam com "?" no lugar de letra acentuada (ex.: "N?o vou desistir dele!") agora saem certas.
+- Menus: "Featurettes" virou "Vídeos de Bastidores"; habilidades com a descrição corrigida.
+
+Quem já aplicou a 1.0: rode `--restaurar` e depois aplique a 1.1 (ou aplique direto sobre os originais).
+
+**1.0 — 04/12/2026:** primeira versão completa.
+
+---
+
 ## Como foi feito (para curiosos e tradutores)
 
 - Os textos ficam em tabelas **LH2** (`2HCL`) dentro dos `BIGFILE.VIV`, que estão no formato **BIGH** da EA. Parte delas está comprimida com **RefPack**, em blocos de 64 KB.
@@ -110,7 +125,7 @@ O jogo original roda a 30 FPS. O RPCS3 tem o patch oficial **"Unlock FPS"** (aut
 - `patch/traducao_ptbr.json` guarda só o texto em português, por tabela e posição.
 
 ### Créditos
-- Tradução, engenharia reversa e ferramentas: **Gustavo Silva Faria** ([GustavoFariaDev](https://github.com/GustavoFariaDev)). O crédito também aparece dentro do jogo, na tela de abertura, junto do aviso de copyright, com auxílio de IA (Claude e Codex), revisada e testada no jogo.
+- Tradução, engenharia reversa e ferramentas: **Gustavo Silva Faria** ([GustavoFariaDev](https://github.com/GustavoFariaDev)). O crédito também aparece dentro do jogo, na tela de abertura, junto do aviso de copyright. A tradução e a revisão foram feitas com auxílio de IA (Claude e Codex), com validação automática dos códigos do jogo e testes no RPCS3.
 - A tradução das DLCs (Dark Forest e outras) é um trabalho separado, do grupo **Brazilian Warriors**, e não faz parte deste repositório.
 - Dante's Inferno © Electronic Arts / Visceral Games. Projeto de fã, sem fins lucrativos e sem afiliação com a EA.
 
