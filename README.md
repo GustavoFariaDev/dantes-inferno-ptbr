@@ -101,21 +101,6 @@ O jogo original roda a 30 FPS. O RPCS3 tem o patch oficial **"Unlock FPS"** (aut
 
 ---
 
-## Versões
-
-**1.1 — 05/12/2026: revisão integral**
-- As 13.524 frases foram relidas uma a uma, com o inglês ao lado: 94 correções.
-- Poema: versos com o sentido invertido corrigidos (ex.: "os pisanos não podem ver Lucca"), um verso que estava vazio, concordância e nomes (Capraia, Calcabrina).
-- Falas: expressões traduzidas ao pé da letra ("Vá embora com você!" → "Fora daqui!", "Vou alimentar você com os cachorros" → "Vou jogar você para os cachorros!").
-- Acentos: 6 frases que apareciam com "?" no lugar de letra acentuada (ex.: "N?o vou desistir dele!") agora saem certas.
-- Menus: "Featurettes" virou "Vídeos de Bastidores"; habilidades com a descrição corrigida.
-
-Quem já aplicou a 1.0: rode `--restaurar` e depois aplique a 1.1 (ou aplique direto sobre os originais).
-
-**1.0 — 04/12/2026:** primeira versão completa.
-
----
-
 ## Como foi feito (para curiosos e tradutores)
 
 - Os textos ficam em tabelas **LH2** (`2HCL`) dentro dos `BIGFILE.VIV`, que estão no formato **BIGH** da EA. Parte delas está comprimida com **RefPack**, em blocos de 64 KB.
